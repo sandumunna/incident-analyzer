@@ -1,0 +1,11 @@
+To run the application:
+Steps:
+Open Command Prompt inside the project folder, then run the following commands in order.
+Step 1: Create a virtual environment
+python -m venv venv
+Step 2: Activate the virtual environment
+venv\Scripts\activate
+Step 3: Install the dependencies
+pip install -r requirements.txt
+Step 4: Start the application
+streamlit run app.py
