@@ -11,7 +11,7 @@ from typing import Callable, Optional
 
 from log_parser import PROBLEM_LEVELS, LogEntry
 
-DEFAULT_MODEL = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
+DEFAULT_MODEL = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
 VALID_SEVERITIES = {"Critical", "High", "Medium", "Low"}
 MAX_PROBLEM_ENTRIES = 300   # keep the prompt small enough for the free tier
 MAX_CHARS = 30000
