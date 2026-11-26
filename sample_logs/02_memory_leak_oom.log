@@ -1,0 +1,35 @@
+2026-11-24 02:10:00 INFO  [report-service] Heap usage 65% after GC
+2026-11-24 02:20:00 INFO  [report-service] Heap usage 67% after GC
+2026-11-24 02:30:00 INFO  [report-service] Heap usage 69% after GC
+2026-11-24 02:40:00 INFO  [report-service] Heap usage 72% after GC
+2026-11-24 02:50:00 INFO  [report-service] Heap usage 74% after GC
+2026-11-24 03:00:00 INFO  [report-service] Heap usage 76% after GC
+2026-11-24 03:10:00 INFO  [report-service] Heap usage 79% after GC
+2026-11-24 03:20:00 WARN  [report-service] Heap usage 80% after GC
+2026-11-24 03:30:00 WARN  [report-service] Heap usage 81% after GC
+2026-11-24 03:40:00 WARN  [report-service] Heap usage 84% after GC
+2026-11-24 03:50:00 WARN  [report-service] Heap usage 86% after GC
+2026-11-24 04:00:00 WARN  [report-service] Heap usage 87% after GC
+2026-11-24 04:10:00 WARN  [report-service] Heap usage 89% after GC
+2026-11-24 04:20:00 WARN  [report-service] Heap usage 90% after GC
+2026-11-24 04:30:00 WARN  [report-service] Heap usage 92% after GC
+2026-11-24 04:40:00 WARN  [report-service] Heap usage 94% after GC
+2026-11-24 04:50:00 WARN  [report-service] Heap usage 95% after GC
+2026-11-24 05:00:00 WARN  [report-service] Heap usage 98% after GC
+2026-11-24 05:02:00 WARN  [report-service] GC overhead high: 38% of CPU time spent in garbage collection
+2026-11-24 05:04:00 WARN  [report-service] GC overhead high: 38% of CPU time spent in garbage collection
+2026-11-24 05:06:00 WARN  [report-service] GC overhead high: 38% of CPU time spent in garbage collection
+2026-11-24 05:08:00 WARN  [report-service] GC overhead high: 38% of CPU time spent in garbage collection
+2026-11-24 05:10:00 WARN  [report-service] GC overhead high: 38% of CPU time spent in garbage collection
+2026-11-24 05:11:00 ERROR [report-service] java.lang.OutOfMemoryError: Java heap space
+    at com.acme.report.PdfBuilder.render(PdfBuilder.java:154)
+2026-11-24 05:11:05 FATAL [report-service] Container OOMKilled (exit code 137), restarting
+2026-11-24 05:12:05 INFO  [report-service] Service starting (restart #1)
+2026-11-24 05:14:05 ERROR [report-service] java.lang.OutOfMemoryError: Java heap space
+2026-11-24 05:14:09 FATAL [report-service] Container OOMKilled (exit code 137), restarting
+2026-11-24 05:15:09 INFO  [report-service] Service starting (restart #2)
+2026-11-24 05:19:09 ERROR [report-service] java.lang.OutOfMemoryError: Java heap space
+2026-11-24 05:19:13 FATAL [report-service] Container OOMKilled (exit code 137), restarting
+2026-11-24 05:20:13 INFO  [report-service] Service starting (restart #3)
+2026-11-24 05:24:13 ERROR [report-service] java.lang.OutOfMemoryError: Java heap space
+2026-11-24 05:24:17 FATAL [report-service] Container OOMKilled (exit code 137), restarting

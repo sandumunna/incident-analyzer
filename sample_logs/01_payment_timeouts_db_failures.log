@@ -1,0 +1,48 @@
+2026-11-24 10:00:20 INFO  [payment-api] Payment processed order=8331 in 158ms
+2026-11-24 10:00:40 INFO  [payment-api] Payment processed order=8404 in 286ms
+2026-11-24 10:01:00 INFO  [payment-api] Payment processed order=8049 in 138ms
+2026-11-24 10:01:20 INFO  [payment-api] Payment processed order=8840 in 257ms
+2026-11-24 10:01:40 INFO  [payment-api] Payment processed order=8096 in 213ms
+2026-11-24 10:02:00 INFO  [payment-api] Payment processed order=8596 in 134ms
+2026-11-24 10:02:15 WARN  [orders-db] Connection pool usage at 85% (17/20)
+2026-11-24 10:02:25 WARN  [orders-db] Connection pool usage at 95% (19/20)
+2026-11-24 10:02:33 ERROR [orders-db] Could not acquire connection from pool after 5011ms: pool exhausted (20/20 in use)
+2026-11-24 10:02:33 ERROR [payment-api] Timeout after 30055ms calling orders-db for order=8076
+2026-11-24 10:02:33 WARN  [payment-api] Retry 2/3 for order=8076
+2026-11-24 10:02:39 ERROR [payment-api] Timeout after 30011ms calling orders-db for order=8492
+2026-11-24 10:02:39 WARN  [payment-api] Retry 3/3 for order=8492
+2026-11-24 10:02:50 ERROR [payment-api] Timeout after 30072ms calling orders-db for order=8121
+2026-11-24 10:02:50 WARN  [payment-api] Retry 1/3 for order=8121
+2026-11-24 10:02:58 ERROR [orders-db] Could not acquire connection from pool after 5080ms: pool exhausted (20/20 in use)
+2026-11-24 10:02:58 ERROR [payment-api] Timeout after 30074ms calling orders-db for order=9291
+2026-11-24 10:02:58 WARN  [payment-api] Retry 1/3 for order=9291
+2026-11-24 10:03:09 ERROR [payment-api] Timeout after 30028ms calling orders-db for order=8101
+2026-11-24 10:03:09 WARN  [payment-api] Retry 1/3 for order=8101
+2026-11-24 10:03:16 ERROR [payment-api] Timeout after 30053ms calling orders-db for order=8593
+2026-11-24 10:03:16 WARN  [payment-api] Retry 1/3 for order=8593
+2026-11-24 10:03:22 ERROR [orders-db] Could not acquire connection from pool after 5039ms: pool exhausted (20/20 in use)
+2026-11-24 10:03:22 ERROR [payment-api] Timeout after 30071ms calling orders-db for order=9169
+2026-11-24 10:03:22 WARN  [payment-api] Retry 3/3 for order=9169
+2026-11-24 10:03:29 ERROR [payment-api] Timeout after 30074ms calling orders-db for order=8211
+2026-11-24 10:03:29 WARN  [payment-api] Retry 3/3 for order=8211
+2026-11-24 10:03:37 ERROR [payment-api] Timeout after 30012ms calling orders-db for order=8762
+2026-11-24 10:03:37 WARN  [payment-api] Retry 3/3 for order=8762
+2026-11-24 10:03:43 ERROR [orders-db] Could not acquire connection from pool after 5007ms: pool exhausted (20/20 in use)
+2026-11-24 10:03:43 ERROR [payment-api] Timeout after 30079ms calling orders-db for order=9155
+2026-11-24 10:03:43 WARN  [payment-api] Retry 1/3 for order=9155
+2026-11-24 10:03:55 ERROR [payment-api] Timeout after 30068ms calling orders-db for order=9393
+2026-11-24 10:03:55 WARN  [payment-api] Retry 2/3 for order=9393
+2026-11-24 10:04:05 ERROR [payment-api] Timeout after 30074ms calling orders-db for order=8953
+2026-11-24 10:04:05 WARN  [payment-api] Retry 2/3 for order=8953
+2026-11-24 10:04:15 ERROR [orders-db] Could not acquire connection from pool after 5031ms: pool exhausted (20/20 in use)
+2026-11-24 10:04:15 ERROR [payment-api] Timeout after 30023ms calling orders-db for order=8613
+2026-11-24 10:04:15 WARN  [payment-api] Retry 3/3 for order=8613
+2026-11-24 10:04:23 ERROR [payment-api] Timeout after 30073ms calling orders-db for order=8167
+2026-11-24 10:04:23 WARN  [payment-api] Retry 2/3 for order=8167
+2026-11-24 10:04:31 ERROR [orders-db] Connection refused: too many connections (max_connections=200)
+    at db.Pool.acquire(pool.py:211)
+    at payment.OrderRepo.save(repo.py:88)
+2026-11-24 10:04:40 ERROR [payment-api] HTTP 503 returned to client: upstream dependency unavailable
+2026-11-24 10:04:49 ERROR [api-gateway] Upstream payment-api returned 503 for POST /v1/payments
+2026-11-24 10:04:58 ERROR [api-gateway] Upstream payment-api returned 503 for POST /v1/payments
+2026-11-24 10:05:28 INFO  [orders-db] Slow query detected: SELECT * FROM orders WHERE status='PENDING' took 41200ms

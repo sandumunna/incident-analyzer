@@ -1,0 +1,28 @@
+2026-11-24 14:00:34 INFO  [inventory-api] GET /items/379 200 51ms
+2026-11-24 14:00:56 INFO  [inventory-api] GET /items/447 200 83ms
+2026-11-24 14:01:08 INFO  [inventory-api] GET /items/206 200 90ms
+2026-11-24 14:01:26 ERROR [inventory-api] Failed to refresh cache entry key=item:420: timeout
+2026-11-24 14:01:49 ERROR [inventory-api] Failed to refresh cache entry key=item:143: timeout
+2026-11-24 14:02:21 INFO  [inventory-api] GET /items/184 200 68ms
+2026-11-24 14:03:01 INFO  [inventory-api] GET /items/43 200 42ms
+2026-11-24 14:03:15 INFO  [inventory-api] GET /items/120 200 21ms
+2026-11-24 14:03:40 WARN  [inventory-api] Slow response 993ms for GET /items/search
+2026-11-24 14:03:58 INFO  [inventory-api] GET /items/75 200 73ms
+2026-11-24 14:04:25 INFO  [inventory-api] GET /items/290 200 60ms
+2026-11-24 14:05:05 INFO  [inventory-api] GET /items/440 200 85ms
+2026-11-24 14:05:45 WARN  [inventory-api] Slow response 1246ms for GET /items/search
+2026-11-24 14:06:18 INFO  [inventory-api] GET /items/461 200 70ms
+2026-11-24 14:06:40 INFO  [inventory-api] GET /items/54 200 81ms
+2026-11-24 14:07:10 INFO  [inventory-api] GET /items/98 200 28ms
+2026-11-24 14:07:26 INFO  [inventory-api] GET /items/57 200 63ms
+2026-11-24 14:07:55 INFO  [inventory-api] GET /items/1 200 39ms
+2026-11-24 14:08:22 INFO  [inventory-api] GET /items/187 200 23ms
+2026-11-24 14:08:34 ERROR [inventory-api] Failed to refresh cache entry key=item:315: timeout
+2026-11-24 14:08:56 INFO  [inventory-api] GET /items/130 200 64ms
+2026-11-24 14:09:25 INFO  [inventory-api] GET /items/63 200 34ms
+2026-11-24 14:10:02 INFO  [inventory-api] GET /items/239 200 81ms
+2026-11-24 14:10:27 INFO  [inventory-api] GET /items/74 200 33ms
+2026-11-24 14:11:00 INFO  [inventory-api] GET /items/136 200 81ms
+2026-11-24 14:11:20 WARN  [notification-service] Email provider responded slowly (2300ms)
+2026-11-24 14:11:40 ERROR [notification-service] Failed to send email to user@example.com: SMTP temporary failure, will retry
+2026-11-24 14:12:20 INFO  [notification-service] Email retry succeeded

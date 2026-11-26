@@ -1,0 +1,27 @@
+2026-11-24 08:59:40 INFO  [auth-service] Token issued for user=u1021
+2026-11-24 09:00:00 ERROR [auth-service] TLS handshake failed with ldap.internal:636: certificate has expired (notAfter=2026-11-24T08:59:59Z)
+2026-11-24 09:00:04 ERROR [auth-service] Login failed for user=u1348: directory lookup error
+2026-11-24 09:00:04 ERROR [web-portal] Received 500 from auth-service on POST /login
+2026-11-24 09:00:08 ERROR [auth-service] Login failed for user=u1608: directory lookup error
+2026-11-24 09:00:13 ERROR [auth-service] Login failed for user=u1593: directory lookup error
+2026-11-24 09:00:18 ERROR [auth-service] Login failed for user=u1070: directory lookup error
+2026-11-24 09:00:20 ERROR [auth-service] Login failed for user=u1967: directory lookup error
+2026-11-24 09:00:20 ERROR [web-portal] Received 500 from auth-service on POST /login
+2026-11-24 09:00:24 ERROR [auth-service] Login failed for user=u1485: directory lookup error
+2026-11-24 09:00:26 ERROR [auth-service] Login failed for user=u1062: directory lookup error
+2026-11-24 09:00:30 ERROR [auth-service] Login failed for user=u1662: directory lookup error
+2026-11-24 09:00:36 ERROR [auth-service] Login failed for user=u1697: directory lookup error
+2026-11-24 09:00:36 ERROR [web-portal] Received 500 from auth-service on POST /login
+2026-11-24 09:00:41 ERROR [auth-service] Login failed for user=u1291: directory lookup error
+2026-11-24 09:00:46 ERROR [auth-service] Login failed for user=u1908: directory lookup error
+2026-11-24 09:00:50 ERROR [auth-service] Login failed for user=u1023: directory lookup error
+2026-11-24 09:00:55 ERROR [auth-service] Login failed for user=u1363: directory lookup error
+2026-11-24 09:00:55 ERROR [web-portal] Received 500 from auth-service on POST /login
+2026-11-24 09:00:58 ERROR [auth-service] Login failed for user=u1625: directory lookup error
+2026-11-24 09:01:00 ERROR [auth-service] Login failed for user=u1505: directory lookup error
+2026-11-24 09:01:02 ERROR [auth-service] Login failed for user=u1223: directory lookup error
+2026-11-24 09:01:07 WARN  [auth-service] Circuit breaker OPEN for ldap.internal:636
+2026-11-24 09:01:17 ERROR [web-portal] Received 500 from auth-service on POST /login
+2026-11-24 09:01:27 ERROR [web-portal] Received 500 from auth-service on POST /login
+2026-11-24 09:01:37 ERROR [web-portal] Received 500 from auth-service on POST /login
+2026-11-24 09:01:47 ERROR [web-portal] Received 500 from auth-service on POST /login
