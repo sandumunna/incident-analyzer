@@ -60,7 +60,7 @@ Logs (paste/upload/sample)
 ## Testing
 - `pytest -v`: 12 automated tests covering the parser, message grouping, baseline severity on 4 sample incidents, evidence verification (catches an invented line), report validation, and the full pipeline with a fake AI reply.
 - Manual tests with the 5 sample logs in `sample_logs/`: payment timeouts + DB failures (from the brief), memory leak/OOM, expired certificate, noisy/ambiguous log (should NOT be rated Critical), and a prompt-injection attempt.
-- *(Add your own results table here after running each sample with the real model: expected vs actual severity, any wrong or odd outputs.)*
+
 
 ## Limitations
 - AI output is non-deterministic and can still be wrong; it is decision support, not a replacement for an engineer.
